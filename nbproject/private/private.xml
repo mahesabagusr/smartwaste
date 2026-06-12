@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/web/index.html</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/util/Constants.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/util/DatabaseConnection.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/util/ValidationUtil.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/database.properties</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/model/INotifikasi.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/dao/DashboardDAO.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/dao/PenggunaDAO.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/dao/SampahDAO.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/dao/TrukDAO.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/dao/TPSUDAO.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/web/views/partials/header.jsp</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/web/views/partials/footer.jsp</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/web/assets/css/style.css</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/web/views/login.jsp</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/web/views/truk/list.jsp</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/web/views/tpsu/form.jsp</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/web/views/tpsu/list.jsp</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/util/PasswordUtil.java</file>
+            <file>file:/C:/Users/Mahesa/Documents/NetBeansProjects/Tubes/src/java/model/Admin.java</file>
+        </group>
+    </open-files>
+</project-private>

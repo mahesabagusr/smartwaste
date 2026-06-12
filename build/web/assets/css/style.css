@@ -1,0 +1,57 @@
+:root {
+    --sw-primary: #198754;
+    --sw-primary-dark: #146c43;
+}
+
+body {
+    background-color: #f6f8fa;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+
+.sw-login-wrapper {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--sw-primary), #0d3a24);
+}
+
+.sw-login-card {
+    width: 100%;
+    max-width: 400px;
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .18);
+}
+
+.sw-stat-card {
+    border: none;
+    border-radius: .85rem;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .06);
+}
+
+.sw-stat-card .display-6 {
+    font-weight: 700;
+}
+
+.sw-capacity-bar {
+    height: 1.25rem;
+}
+
+.table thead {
+    background-color: #eef2f5;
+}
+
+/* Capacity status colors */
+.status-aman { color: var(--sw-primary); font-weight: 600; }
+.status-peringatan { color: #fd7e14; font-weight: 600; }
+.status-penuh { color: #dc3545; font-weight: 700; }
+
+footer.sw-footer {
+    color: #6c757d;
+    font-size: .875rem;
+}
